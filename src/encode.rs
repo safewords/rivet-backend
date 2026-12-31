@@ -379,6 +379,9 @@ pub enum EncoderBackend {
     /// and an AMD card's in `amd` builds. By name, or behind QSV, and behind AMF
     /// and HIP, with `RIVET_OPENCL_ENCODE=1`.
     OpenCl,
+    /// The same through Vulkan, on any vendor's card, in a build with that vendor's
+    /// feature. By name, or last of a card's with `RIVET_VULKAN_ENCODE=1`.
+    Vulkan,
     /// The native software H.264 / H.265 encoders (`h26x_sw`). Asking for
     /// this by name works with or without the `h26x-fallback` feature — the
     /// feature gates only whether the chain reaches it unasked.
